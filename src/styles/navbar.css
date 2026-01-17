@@ -1,0 +1,68 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  background-color: #131921;
+  color: white;
+}
+
+.nav-left, .nav-center, .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-left { flex: 1; }
+.nav-center { flex: 1; justify-content: center; }
+.nav-right { flex: 1; justify-content: flex-end; gap: 12px; }
+
+.nav-left h2 { margin: 0; cursor: pointer; }
+
+.nav-right a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-right a:hover { text-decoration: underline; }
+
+.nav-search {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+  width: 350px;
+  max-width: 100%;
+}
+
+.nav-search:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.navbar button {
+  background-color: #f08804;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.navbar button:hover { background-color: #d97706; }
+
+.cart-count {
+  background-color: #e11d48;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  margin-left: 6px;
+}
+
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; align-items: stretch; gap: 10px; }
+  .nav-left, .nav-center, .nav-right { justify-content: center; width: 100%; }
+  .nav-search { width: 80%; }
+}

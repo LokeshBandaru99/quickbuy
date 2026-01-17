@@ -1,0 +1,70 @@
+.home-page {
+  padding: 20px;
+}
+
+.banner-home {
+  position: relative;
+  width: 100%;
+  height: 320px;              
+  margin-bottom: 20px;
+  overflow: hidden;         
+}
+
+.banner-home img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         
+  border-radius: 8px;
+}
+
+.banner-home {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+.section {
+  margin-top: 25px;
+}
+
+.section h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.deals-grid,
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.deal-timer-home {
+  background: #fef3c7;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 4px;
+  color: white;
+}
+
+.badge.deal { background: #dc2626; }
+.badge.offer { background: #2563eb; }
+
+@media (max-width: 768px) {
+  .products-grid,
+  .deals-grid,
+  .offers-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+}

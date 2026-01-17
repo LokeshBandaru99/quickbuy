@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.form-container {
+  background-color: #ffffff;
+  padding: 30px 25px;
+  border-radius: 8px;
+  width: 350px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form h2 {
+  text-align: center;
+  color: #2874f0;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+form input {
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  transition: all 0.2s ease;
+  font-size: 1rem;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #2874f0;
+  box-shadow: 0 0 0 1px rgba(40, 116, 240, 0.3);
+}
+
+input::placeholder {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+form button {
+  padding: 10px;
+  background-color: #2874f0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+form button:hover:not(:disabled) {
+  background-color: #0b52d1;
+}
+
+form button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+form p {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+form span {
+  color: #2874f0;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.back-login {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.forgot-password span,
+.back-login span {
+  color: #2874f0;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.forgot-password span:hover,
+.back-login span:hover {
+  text-decoration: underline;
+}
+
+.otp-input {
+  border: 2px dashed #2874f0;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 1.1rem;
+  background-color: #f0f9ff;
+}
+
+.form-error {
+  color: #dc2626;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.form-success {
+  color: #16a34a;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #131921;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.navbar .logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.nav-links li:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .form-container {
+    width: 90%;
+    padding: 24px 18px;
+  }
+
+  form h2 {
+    font-size: 1.25rem;
+  }
+}
